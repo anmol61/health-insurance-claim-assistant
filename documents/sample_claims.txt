@@ -1,0 +1,143 @@
+HEALTH SHIELD PLUS — SAMPLE CLAIM SCENARIOS
+Document Reference: HSP-SAMPLE-CLAIMS-2025
+Insurer: Synthetic Insurance Co. (Demonstration Only)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SAMPLE CLAIM 1 — PLANNED KNEE REPLACEMENT (GOLD PLAN)
+
+Patient: Mr. Ramesh Kumar (Age 58)
+Policy: Gold Plan, Sum Insured ₹5,00,000, Active since 01-Jan-2022
+Hospitalisation: 5 days at Network Hospital
+Diagnosis: Osteoarthritis, right knee — total knee replacement surgery
+
+Expenses:
+  Room charges (5 days × ₹5,000/day): ₹25,000
+  Surgeon and anaesthetist fees: ₹1,50,000
+  Implant (knee prosthesis): ₹1,20,000
+  Operation theatre: ₹30,000
+  Medicines and consumables: ₹25,000
+  Diagnostic tests: ₹15,000
+  Physiotherapy (in-hospital): ₹10,000
+  Total: ₹3,75,000
+
+Assessment:
+  - Joint replacement has 24-month waiting period. Policy active since Jan 2022, so waiting period completed.
+  - Room charges within limit (₹5,000/day for Gold plan). No proportionate deduction.
+  - Implant: ₹1,20,000. Sub-limit is 50% of sum insured = ₹2,50,000. Within limit.
+  - Total admissible: ₹3,75,000
+  - Deductible (Gold): ₹3,000. Amount: ₹3,72,000
+  - Co-payment (Gold): 10% of ₹3,72,000 = ₹37,200
+  - Estimated payable: ₹3,34,800
+  - Remaining sum insured: ₹5,00,000 - ₹3,34,800 = ₹1,65,200
+
+Required documents: Claim form, discharge summary, itemised bills, implant invoice and sticker, pre-operative reports, physiotherapy records, KYC.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SAMPLE CLAIM 2 — EMERGENCY APPENDECTOMY (SILVER PLAN)
+
+Patient: Ms. Priya Sharma (Age 32)
+Policy: Silver Plan, Sum Insured ₹3,00,000, Active since 15-Mar-2025
+Hospitalisation: 3 days at Non-Network Hospital (Reimbursement)
+Diagnosis: Acute appendicitis — emergency laparoscopic appendectomy
+
+Expenses:
+  Room charges (3 days × ₹4,000/day): ₹12,000
+  Surgeon fees: ₹50,000
+  Anaesthetist fees: ₹10,000
+  Operation theatre and equipment: ₹20,000
+  Medicines: ₹8,000
+  Diagnostic tests (ultrasound, blood tests): ₹6,000
+  Total: ₹1,06,000
+
+Assessment:
+  - Emergency admission. Initial 30-day waiting period: policy active since Mar 2025 — but this is an emergency/accident scenario and the 30-day wait applies only to illness, not accidents. However, appendicitis is an illness. If claim is within 30 days of inception, it would be denied. Assuming claim is after the 30-day waiting period.
+  - Room rent: ₹4,000/day, limit is ₹3,000/day (Silver). Proportionate deduction applies.
+  - Ratio: 3000/4000 = 75%
+  - Admissible after proportionate deduction: ₹1,06,000 × 0.75 = ₹79,500
+  - Deductible (Silver): ₹5,000. Amount: ₹74,500
+  - Co-payment (Silver): 20% of ₹74,500 = ₹14,900
+  - Estimated payable: ₹59,600
+
+Required documents: Claim form (Form B for reimbursement), discharge summary, all original bills and receipts, prescription copies, diagnostic reports, KYC, cancelled cheque.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SAMPLE CLAIM 3 — MATERNITY CLAIM (DIAMOND PLAN)
+
+Patient: Mrs. Anita Verma (Age 29)
+Policy: Diamond Plan, Sum Insured ₹25,00,000, Active since 01-Jun-2023
+Hospitalisation: 4 days at Network Hospital
+Diagnosis: Full-term pregnancy — Caesarean section delivery
+
+Expenses:
+  Room charges (4 days × ₹10,000/day): ₹40,000
+  Surgeon and OBG fees: ₹60,000
+  Anaesthetist fees: ₹15,000
+  Operation theatre: ₹25,000
+  Medicines and consumables: ₹15,000
+  Neonatal care (baby, 2 days observation): ₹20,000
+  Total: ₹1,75,000
+
+Assessment:
+  - Diamond plan includes maternity cover: ₹1,25,000 for C-section.
+  - No room rent limit on Diamond plan. No proportionate deduction.
+  - No deductible on Diamond plan.
+  - No co-payment on Diamond plan.
+  - Maternity sub-limit: ₹1,25,000 for C-section.
+  - Total bill ₹1,75,000 exceeds maternity limit.
+  - Neonatal care (₹20,000) is covered separately under newborn baby cover.
+  - Maternity payable: ₹1,25,000 (capped at sub-limit)
+  - Newborn care: ₹20,000
+  - Total estimated payable: ₹1,45,000
+  - Policyholder bears: ₹30,000 (excess over maternity sub-limit)
+
+Required documents: Claim form, discharge summary, pregnancy records, delivery notes, baby's birth certificate, all original bills, KYC.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SAMPLE CLAIM 4 — DENIED CLAIM (COSMETIC SURGERY)
+
+Patient: Mr. Vikram Joshi (Age 42)
+Policy: Platinum Plan, Sum Insured ₹10,00,000, Active since 01-Jan-2024
+Hospitalisation: 2 days at Network Hospital
+Diagnosis: Rhinoplasty (cosmetic nose surgery)
+
+Expenses:
+  Total: ₹2,80,000
+
+Assessment:
+  - CLAIM DENIED
+  - Reason: Cosmetic and aesthetic procedures are excluded under Section 5.1(a) of the policy.
+  - The surgery was performed for cosmetic enhancement, not for a functional or medical necessity.
+  - If the rhinoplasty were medically necessary (e.g., post-accident reconstruction or breathing obstruction), supporting documentation from the treating surgeon would be required, and the claim may be reconsidered.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SAMPLE CLAIM 5 — DAY CARE DIALYSIS (PLATINUM PLAN)
+
+Patient: Mr. Suresh Patel (Age 65)
+Policy: Platinum Plan, Sum Insured ₹10,00,000, Active since 01-Apr-2022
+Treatment: 12 sessions of haemodialysis over 1 month (day care procedure)
+Diagnosis: Chronic kidney disease, Stage 4
+
+Expenses per session:
+  Dialysis charges: ₹3,500
+  Consumables: ₹1,500
+  Total per session: ₹5,000
+  Total for 12 sessions: ₹60,000
+
+Assessment:
+  - Dialysis is a listed day care procedure. No 24-hour hospitalisation requirement.
+  - Platinum plan: No deductible, no co-payment.
+  - No room rent issue for day care.
+  - CKD is not a pre-existing condition for this patient (diagnosed after policy inception).
+  - Total admissible: ₹60,000
+  - Estimated payable: ₹60,000
+
+Required documents: Claim form, day care procedure certificate from hospital, treatment records, nephrologist's prescription, all original bills, diagnostic reports (creatinine, GFR), KYC.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DISCLAIMER: These are synthetic claim scenarios created for demonstration purposes only. They do not represent real claims or real patients.

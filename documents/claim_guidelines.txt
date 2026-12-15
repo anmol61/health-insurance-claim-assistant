@@ -1,0 +1,138 @@
+HEALTH SHIELD PLUS — CLAIM PROCESSING GUIDELINES
+Document Reference: HSP-CLM-GUIDE-2025
+Insurer: Synthetic Insurance Co. (Demonstration Only)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CHAPTER 1 — CLAIM ELIGIBILITY CRITERIA
+
+1.1 The policyholder must have an active policy at the time of hospitalisation.
+1.2 The treatment must be medically necessary as certified by the treating doctor.
+1.3 The hospitalisation must meet the minimum 24-hour requirement (except for day care procedures listed in the policy).
+1.4 The claim must not fall within any waiting period (initial 30-day, pre-existing 36-month, or specific disease 24-month).
+1.5 The treatment must not fall under any exclusion listed in Section 5 of the policy document.
+1.6 The claim must be intimated within the prescribed timelines.
+
+CHAPTER 2 — CLAIM INTIMATION TIMELINES
+
+2.1 Planned Hospitalisation: Intimate the insurer at least 48 hours before admission.
+2.2 Emergency Hospitalisation: Intimate the insurer within 24 hours of admission.
+2.3 Late Intimation: Claims intimated beyond the prescribed timeline may still be considered if the delay is due to genuine reasons and accompanied by a written explanation.
+2.4 Claim Submission Deadline: All reimbursement claims must be submitted within 15 days of discharge. Extensions may be granted for up to 30 days with valid reasons.
+
+CHAPTER 3 — CLAIM AMOUNT CALCULATION
+
+3.1 Step-by-Step Calculation Process
+
+Step 1: Total Hospital Bill
+  Sum of all expenses: room charges, treatment, medicines, diagnostics, surgeon fees, etc.
+
+Step 2: Remove Non-Admissible Charges
+  Deduct expenses falling under exclusions (cosmetic items, personal comfort, non-medical expenses).
+
+Step 3: Apply Room Rent Proportionate Deduction (if applicable)
+  If actual room rent exceeds the policy room rent limit:
+  Admissible Amount = Total Admissible × (Room Rent Limit / Actual Room Rent per day)
+
+Step 4: Apply Treatment Sub-Limits (if applicable)
+  Cap specific treatments to their sub-limits (e.g., cataract surgery at ₹40,000 per eye).
+
+Step 5: Apply Deductible
+  Deduct the per-hospitalisation deductible amount.
+  Silver Plan: ₹5,000 deductible
+  Gold Plan: ₹3,000 deductible
+  Platinum and Diamond Plans: Nil deductible
+
+Step 6: Apply Co-payment
+  Calculate co-payment on the remaining admissible amount.
+  Silver Plan: 20% co-payment
+  Gold Plan: 10% co-payment
+  Platinum and Diamond Plans: Nil co-payment
+
+Step 7: Check Against Sum Insured
+  The final payable amount cannot exceed the remaining sum insured for the policy year.
+
+Final Payable = min(Amount after Co-payment, Remaining Sum Insured)
+
+3.2 Worked Example — Gold Plan
+
+A Gold Plan policyholder (Sum Insured: ₹5,00,000) is hospitalised for 5 days.
+  Total hospital bill: ₹2,50,000
+  Non-admissible charges (personal items, registration): ₹5,000
+  Actual room rent: ₹7,000/day, Policy limit: ₹5,000/day
+
+  Step 1: Total bill = ₹2,50,000
+  Step 2: After removing non-admissible = ₹2,45,000
+  Step 3: Proportionate deduction ratio = 5000/7000 = 71.43%
+           Admissible after room rent adjustment = ₹2,45,000 × 0.7143 = ₹1,75,000 (approx)
+  Step 4: No specific sub-limit treatment involved
+  Step 5: Deductible = ₹3,000. Amount = ₹1,75,000 - ₹3,000 = ₹1,72,000
+  Step 6: Co-payment = 10% of ₹1,72,000 = ₹17,200. Payable = ₹1,72,000 - ₹17,200 = ₹1,54,800
+  Step 7: Within sum insured limit? Yes (₹1,54,800 < ₹5,00,000)
+
+  Final Estimated Payable: ₹1,54,800
+
+3.3 Worked Example — Silver Plan
+
+A Silver Plan policyholder (Sum Insured: ₹3,00,000) has a cataract surgery.
+  Total hospital bill: ₹60,000
+  Cataract sub-limit: ₹40,000 per eye
+
+  Step 1: Total bill = ₹60,000
+  Step 2: All charges admissible = ₹60,000
+  Step 3: No room rent issue (day care)
+  Step 4: Cataract sub-limit applies. Capped at ₹40,000
+  Step 5: Deductible = ₹5,000. Amount = ₹40,000 - ₹5,000 = ₹35,000
+  Step 6: Co-payment = 20% of ₹35,000 = ₹7,000. Payable = ₹35,000 - ₹7,000 = ₹28,000
+  Step 7: Within sum insured limit? Yes
+
+  Final Estimated Payable: ₹28,000
+
+CHAPTER 4 — DOCUMENT VERIFICATION CHECKLIST
+
+4.1 Mandatory Documents (Claim will not be processed without these)
+  □ Signed claim form (Form A for cashless, Form B for reimbursement)
+  □ Original discharge summary from hospital
+  □ Original itemised hospital bills
+  □ Original pharmacy bills with doctor's prescription
+  □ KYC documents (Aadhaar/PAN and address proof)
+
+4.2 Situation-Specific Documents
+  □ Accident/Injury: FIR copy or medico-legal case (MLC) report
+  □ Maternity: Pregnancy confirmation certificate, delivery records
+  □ Pre-existing disease: Previous treatment records and doctor's declaration
+  □ Day care procedure: Doctor's certificate confirming the procedure
+  □ Domiciliary treatment: Doctor's written recommendation explaining why hospitalisation was not possible
+
+4.3 Additional Documents (may be requested)
+  □ Investigation reports (blood tests, MRI, CT scan reports)
+  □ Doctor's treatment notes and progress reports
+  □ Second opinion report (for high-value claims exceeding ₹5,00,000)
+  □ Employer's leave certificate (if employed)
+
+CHAPTER 5 — CLAIM SETTLEMENT TIMELINES
+
+5.1 Cashless Claims
+  - Pre-authorisation response: 2 hours (emergency) / 12 hours (planned)
+  - Final settlement: Within 7 working days of final bill submission
+
+5.2 Reimbursement Claims
+  - Acknowledgement of claim: Within 48 hours of receipt
+  - Query raised (if documents incomplete): Within 15 days of receipt
+  - Settlement after complete documents: Within 30 days
+  - Interest on delayed settlement: 2% above bank rate per annum for delays beyond 30 days
+
+5.3 Claim Denial
+  - Written communication with specific reasons for denial
+  - Policyholder can appeal within 30 days of denial
+  - Appeal reviewed by senior medical officer within 15 days
+
+CHAPTER 6 — FRAUD PREVENTION
+
+6.1 The insurer reserves the right to investigate any claim suspected of fraud.
+6.2 Fraudulent claims include inflated bills, fabricated treatments, non-disclosure of pre-existing conditions, and multiple claims for the same treatment.
+6.3 Proven fraud results in claim denial, policy cancellation, and potential legal action.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DISCLAIMER: This is a synthetic guidelines document created for demonstration purposes only.

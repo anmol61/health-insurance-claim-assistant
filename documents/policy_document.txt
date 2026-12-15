@@ -1,0 +1,215 @@
+HEALTH SHIELD PLUS — COMPREHENSIVE HEALTH INSURANCE POLICY
+Policy Number: HSP-2025-SAMPLE
+Insurer: Synthetic Insurance Co. (Demonstration Only)
+Effective Date: 01-January-2025 to 31-December-2025
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION 1 — DEFINITIONS
+
+1.1 "Policyholder" means the individual named in the policy schedule who has purchased this insurance.
+1.2 "Sum Insured" means the maximum amount payable by the insurer during one policy year, as specified in the policy schedule.
+1.3 "Hospitalisation" means admission to a hospital for a minimum continuous period of 24 hours for medically necessary treatment.
+1.4 "Pre-existing Disease" means any condition, ailment, injury, or disease that is diagnosed or for which medical advice or treatment was recommended by or received from a medical practitioner, prior to the first policy inception date.
+1.5 "Cashless Facility" means a facility extended by the insurer whereby payments for treatment at network hospitals are settled directly between the hospital and the insurer.
+1.6 "Co-payment" means the fixed percentage of an admissible claim amount that the policyholder must bear.
+1.7 "Deductible" means the initial amount of a claim that the policyholder must pay before the insurer begins to pay.
+1.8 "Day Care Procedure" means a procedure or treatment that requires hospitalisation for less than 24 hours due to advances in medical technology.
+1.9 "Network Hospital" means a hospital that has an agreement with the insurer or its TPA for cashless treatment.
+1.10 "Room Rent Limit" means the maximum daily charge for hospital room and boarding that is admissible under the policy.
+
+SECTION 2 — PLAN OPTIONS AND SUM INSURED
+
+Plan A — Silver:
+  Sum Insured: ₹3,00,000
+  Room Rent Limit: ₹3,000 per day (max 1% of sum insured)
+  ICU Charges: ₹6,000 per day (max 2% of sum insured)
+  Co-payment: 20% of admissible claim
+  Deductible: ₹5,000 per hospitalisation
+  Annual Premium: ₹8,500
+
+Plan B — Gold:
+  Sum Insured: ₹5,00,000
+  Room Rent Limit: ₹5,000 per day (max 1% of sum insured)
+  ICU Charges: ₹10,000 per day (max 2% of sum insured)
+  Co-payment: 10% of admissible claim
+  Deductible: ₹3,000 per hospitalisation
+  Annual Premium: ₹14,000
+
+Plan C — Platinum:
+  Sum Insured: ₹10,00,000
+  Room Rent Limit: No limit (private room)
+  ICU Charges: No limit
+  Co-payment: Nil
+  Deductible: Nil
+  Annual Premium: ₹25,000
+
+Plan D — Diamond:
+  Sum Insured: ₹25,00,000
+  Room Rent Limit: No limit (private suite)
+  ICU Charges: No limit
+  Co-payment: Nil
+  Deductible: Nil
+  Maternity Cover: Included (₹75,000 normal / ₹1,25,000 C-section)
+  Annual Premium: ₹45,000
+
+SECTION 3 — COVERAGE AND BENEFITS
+
+3.1 In-Patient Hospitalisation
+Covers expenses incurred during hospitalisation for a minimum continuous period of 24 hours, including:
+  a) Room, boarding, and nursing charges (subject to room rent limits)
+  b) Surgeon, anaesthetist, medical practitioner, and consultant fees
+  c) Anaesthesia, blood, oxygen, operation theatre charges
+  d) Medicines and drugs
+  e) Diagnostic tests and procedures during hospitalisation
+  f) Cost of prosthetic and implant devices (up to 50% of sum insured per device)
+
+3.2 Pre-Hospitalisation Expenses
+Medical expenses incurred up to 30 days before the date of hospitalisation, related to the condition for which hospitalisation was required.
+
+3.3 Post-Hospitalisation Expenses
+Medical expenses incurred up to 60 days after the date of discharge from the hospital, related to the condition for which hospitalisation was done.
+
+3.4 Day Care Procedures
+Covers 541 listed day care procedures including but not limited to:
+  - Cataract surgery
+  - Dialysis
+  - Chemotherapy and radiotherapy
+  - Lithotripsy
+  - Tonsillectomy
+  - Dental surgery requiring hospitalisation
+  - Coronary angiography (diagnostic)
+
+3.5 Ambulance Charges
+  - Emergency ambulance: Up to ₹2,500 per hospitalisation
+  - Air ambulance: Up to ₹2,50,000 per policy year (Platinum and Diamond plans only)
+
+3.6 Domiciliary Hospitalisation
+Covers medical treatment at home when the patient cannot be moved to a hospital, or hospital beds are unavailable, for conditions that would normally require hospitalisation. Minimum treatment period: 3 consecutive days.
+
+3.7 Organ Donor Expenses
+Covers hospitalisation expenses of a living organ donor for organ harvesting, up to 10% of the sum insured.
+
+3.8 AYUSH Treatment
+Covers treatment under Ayurveda, Yoga, Unani, Siddha, and Homeopathy (AYUSH) systems at government-recognised AYUSH hospitals. Covered up to ₹50,000 or 25% of sum insured, whichever is lower.
+
+3.9 Annual Health Check-Up
+One free annual health check-up per policyholder, up to ₹5,000. Available after first year of continuous coverage.
+
+SECTION 4 — WAITING PERIODS
+
+4.1 Initial Waiting Period: 30 days from the first policy inception date. No claims are payable during this period except for accidents.
+4.2 Pre-existing Disease Waiting Period: 36 months (3 years) from the first policy inception date. After completion of 36 continuous months, pre-existing diseases are covered.
+4.3 Specific Disease Waiting Period: 24 months (2 years) from the first policy inception date for the following conditions:
+  - Cataract and eye-related surgeries
+  - Joint replacement surgery
+  - Benign prostatic hypertrophy
+  - Surgery for hernia
+  - Surgery for hydrocele
+  - Surgery for fistula, piles, and sinuses
+  - Hysterectomy for menorrhagia or fibromyoma
+  - Surgery for tonsils and adenoids
+  - Surgery for gall bladder and kidney stones
+  - Internal tumours, cysts, nodules, and polyps (benign)
+  - Gastric and duodenal ulcers
+  - Surgery for varicose veins and varicose ulcers
+  - Thyroid disorders
+
+SECTION 5 — EXCLUSIONS
+
+The following are not covered under this policy:
+
+5.1 General Exclusions
+  a) Treatment for cosmetic or aesthetic purposes
+  b) Dental treatment (unless requiring hospitalisation due to accident)
+  c) Congenital external diseases or defects
+  d) Expenses related to spectacles, hearing aids, and similar external aids
+  e) Treatment for obesity, weight management, and related procedures
+  f) Infertility treatment and assisted reproduction (IVF, IUI) unless specified
+  g) Treatment for sexually transmitted diseases
+  h) War, nuclear contamination, and similar perils
+  i) Self-inflicted injuries or attempted suicide
+  j) Injuries from participation in hazardous activities or adventure sports
+  k) Treatment outside India (unless covered by specific endorsement)
+  l) Experimental or unproven treatments
+  m) Vitamins, tonics, food supplements, and over-the-counter medications
+  n) Personal comfort items (TV, phone, guest charges)
+  o) Service charges, registration fees, and admission fees exceeding 10% of room charges
+
+5.2 Alcohol and Substance Abuse
+Treatment for conditions directly caused by or associated with alcohol or drug abuse/addiction.
+
+5.3 Maternity Exclusions (Plans A, B, and C)
+Maternity expenses, including pre-natal, delivery, and post-natal expenses, are not covered under Silver, Gold, and Platinum plans.
+
+5.4 Specific Treatment Exclusions
+  a) Treatment for refractive error correction (LASIK, PRK)
+  b) Treatment for baldness, hair fall, and hair transplant
+  c) Stem cell therapy (unless scientifically established)
+  d) Robotic surgery premium charges (unless medically necessary)
+
+SECTION 6 — CLAIM PROCESS
+
+6.1 Cashless Claims (Network Hospitals Only)
+  Step 1: Inform the insurer or TPA within 24 hours of hospitalisation (within 48 hours for emergency).
+  Step 2: Hospital submits pre-authorisation form to the TPA.
+  Step 3: TPA reviews and approves or denies the pre-authorisation within 2 hours (emergency) or 12 hours (planned).
+  Step 4: At discharge, hospital sends final bill to TPA for settlement.
+  Step 5: TPA settles the admissible amount directly with the hospital.
+  Step 6: Policyholder pays co-payment and non-admissible charges.
+
+6.2 Reimbursement Claims
+  Step 1: Inform the insurer or TPA within 24 hours of hospitalisation.
+  Step 2: Policyholder pays all hospital bills.
+  Step 3: Submit claim form with original documents within 15 days of discharge.
+  Step 4: TPA processes the claim within 30 days of receiving complete documents.
+  Step 5: Admissible amount is reimbursed to the policyholder's bank account.
+
+6.3 Required Documents for Claim
+  a) Duly filled and signed claim form
+  b) Original hospital discharge summary
+  c) Original hospital bills and receipts (itemised)
+  d) Original pharmacy bills with prescriptions
+  e) Original diagnostic test reports and bills
+  f) Doctor's prescription and treatment notes
+  g) Pre-authorisation form (for cashless claims)
+  h) FIR copy (for accident cases)
+  i) KYC documents (ID proof, address proof)
+  j) Cancelled cheque or bank details (for reimbursement)
+  k) Policy copy or health card
+  l) Any other documents as required by the insurer
+
+SECTION 7 — SUB-LIMITS AND CAPPING
+
+7.1 Room Rent Sub-Limit
+If the actual room charges exceed the room rent limit, all associated charges (surgeon fees, medical practitioner fees, diagnostics) are proportionately reduced in the same ratio.
+
+Proportionate Deduction Formula:
+  Admissible Amount = Actual Amount × (Room Rent Limit / Actual Room Rent)
+
+Example: If the room rent limit is ₹5,000/day and the policyholder chooses a room of ₹8,000/day, all charges will be reduced to 62.5% (5000/8000).
+
+7.2 Specific Treatment Sub-Limits
+  - Cataract surgery: Up to ₹40,000 per eye (Silver and Gold plans)
+  - Ambulance: Up to ₹2,500 per hospitalisation
+  - Domiciliary treatment: Up to 10% of sum insured per policy year
+
+7.3 Cumulative Bonus
+For every claim-free year, the sum insured increases by 10%, up to a maximum of 50% of the base sum insured. Any claim during the year resets the bonus to 0%.
+
+SECTION 8 — RENEWAL AND PORTABILITY
+
+8.1 The policy is renewable lifelong, subject to timely payment of premiums.
+8.2 A grace period of 30 days is allowed for premium payment at renewal.
+8.3 The policyholder has the right to port this policy to another insurer under IRDAI portability guidelines.
+8.4 No-claim bonus accumulated is transferable during portability.
+
+SECTION 9 — GRIEVANCE REDRESSAL
+
+9.1 Policyholders may file complaints with the insurer's grievance cell.
+9.2 If unresolved within 15 days, the policyholder may approach the Insurance Ombudsman.
+9.3 The insurer's turnaround time for claim settlement is 30 days from receipt of complete documents.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DISCLAIMER: This is a synthetic policy document created for demonstration purposes only. It does not represent an actual insurance policy. No real insurance coverage is provided or implied. Synthetic Insurance Co. is a fictitious entity.
